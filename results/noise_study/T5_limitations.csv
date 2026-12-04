@@ -1,0 +1,11 @@
+topic,limitation
+trials,"3 noisy run(s) at 3 distinct level(s), 2 clean run(s); one trial per noise level"
+noise is a setting,"added noise is software AWGN in dBFS on node A's received I/Q only; it is not Eb/N0 and does not impair the A->B direction"
+link drift,"estimated B->A packet power ranged -30.2 to -15.9 dBFS across runs with the same TX/RX gains, so the dBFS setting alone does not control signal-to-noise"
+not only noise,"failed attempts include TX-to-RX switch-over losses (fragments) and whole replies missed even with no added noise (clean runs); noise is not the only cause"
+estimates,"packet power assumes the whole packet is inside one capture; Eb/N0 assumes added noise dominates the real receiver noise; both are estimates, not measurements"
+detector,"two peer-energy detectors are reported (legacy CFO-tone and auto power-rise for clean receivers); they can classify a clean-run attempt differently"
+unlogged,"captures in which the radio returned no samples are not logged and cannot be counted"
+clocks,"the two PCs' clocks were not synchronised; cross-node timing uses order and intervals only"
+aborted runs,"aborted runs contribute convergence values only for committed rounds; nothing is interpolated"
+code version,"Windows code that produced node A's 10-26 logs was not archived with those runs"

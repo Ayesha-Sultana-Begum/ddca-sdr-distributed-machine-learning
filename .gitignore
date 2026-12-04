@@ -1,0 +1,64 @@
+# Upstream code and non-public dependencies (see external/README.md, THIRD_PARTY_NOTICES.md)
+external/*
+!external/README.md
+
+# Advisor-provided USRP functions and derived packet-layer helpers must never be committed
+usrpSendVector.m
+usrpReceiveVector.m
+bytesToBits.m
+bitsToBytes.m
+ddca54_*.m
+ddca_54_error_experiment/
+
+# Generated output of runs and analyses (published summaries live in results/)
+two_node_hardware/results/
+two_node_hardware/data/
+three_node_software/results/
+three_node_software/data/
+analysis/*/results/
+analysis/*/figures/
+analysis/*/data/
+analysis/*/logs/
+analysis/*/inputs/
+
+# Datasets, MATLAB data and raw captures
+*.mat
+covtype*
+*.libsvm*
+*.c64
+*.dat
+*.bin
+*.fig
+
+# Archives, backups, checkpoints, internal notes
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.bz2
+*.sha256
+checkpoints/
+backups/
+*_BACKUP*
+WORK_SESSION_CHECKPOINT.md
+*.log
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+
+# OS / editor / Python
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+*.pyc
+.venv/

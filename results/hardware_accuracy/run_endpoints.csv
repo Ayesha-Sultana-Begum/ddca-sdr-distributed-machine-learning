@@ -1,0 +1,13 @@
+runId,condition,sessionDate,statusA,statusB,committedA,committedB,committedBoth,nodeA_protocolEnd_s,nodeA_lastEvent,timeZeroSource,nodeA_message
+baseline,clean,2026-10-23,done,done,5,5,5,109.881232900003,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N01,noise_-12dBFS,2026-10-23,abort,abort,1,1,1,257.892796900002,listen//timeout,committedAt(1) - commTime(1) - computeTime(1),No reply for round 2 after 6 attempts. Committed round: 1. Resume later with the saved state.
+N02,noise_-16dBFS,2026-10-26,done,done,5,5,5,382.598735700001,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+C03,clean,2026-10-26,done,done,5,5,5,223.173661300001,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N03,noise_-18dBFS,2026-10-26,abort,abort,0,0,0,236.087549799998,listen//timeout,state_A.pending.createdAt - pending.computeTime (round 1),No reply for round 1 after 6 attempts. Committed round: 0. Resume later with the saved state.
+C04,clean,2026-11-09,done,done,5,5,5,182.702221900001,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N04c,noise_-16dBFS,2026-11-09,abort,abort,0,0,0,235.840063999997,listen//timeout,state_A.pending.createdAt - pending.computeTime (round 1),No reply for round 1 after 6 attempts. Committed round: 0. Resume later with the saved state.
+C05,clean,2026-11-16,done,done,5,5,5,107.282275900001,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N06,noise_-18dBFS,2026-11-16,done,done,5,5,5,143.034012899997,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N07,noise_-16dBFS,2026-11-16,done,done,5,5,5,104.151724299995,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent
+N08,noise_-12dBFS,2026-11-16,abort,abort,0,0,0,235.463138800003,listen//timeout,state_A.pending.createdAt - pending.computeTime (round 1),No reply for round 1 after 6 attempts. Committed round: 0. Resume later with the saved state.
+N08d,noise_-12dBFS,2026-11-16,done,done,5,5,5,143.300643799996,transmit/fin/,committedAt(1) - commTime(1) - computeTime(1),all 5 rounds committed; FIN sent

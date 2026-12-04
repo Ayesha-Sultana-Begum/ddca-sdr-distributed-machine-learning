@@ -1,0 +1,6 @@
+round,gap_baseline,elapsedA_s_baseline,gap_N01,elapsedA_s_N01,gap_N02,elapsedA_s_N02,gap_C03,elapsedA_s_C03,gap_N03,elapsedA_s_N03
+1,0.966150208,21.239,0.966150208,19.201,0.966150208,60.574,0.966150208,18.507,aborted in this round,aborted in this round
+2,0.933579228,40.117,aborted in this round,aborted in this round,0.933579228,80.109,0.933579228,36.951,not reached,not reached
+3,0.901958320,59.434,not reached,not reached,0.901958320,176.516,0.901958320,95.284,not reached,not reached
+4,0.871414851,78.727,not reached,not reached,0.871414851,313.636,0.871414851,153.400,not reached,not reached
+5,0.841838666,97.894,not reached,not reached,0.841838666,371.285,0.841838666,211.539,not reached,not reached

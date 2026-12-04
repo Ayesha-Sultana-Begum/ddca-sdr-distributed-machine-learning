@@ -1,0 +1,5 @@
+condition,addedNoiseA_dBFS_configured,trials,runIds,sessions,completed,completionRate,completionRate_Wilson95_low,completionRate_Wilson95_high,commTimeCompleted_median_s,commTimeCompleted_min_s,commTimeCompleted_max_s,retransmissionsA_median,BtoA_packetPower_median_dBFS_ESTIMATE,BtoA_packetPower_range_dB,EbN0_atA_median_dB_ESTIMATE,note
+clean,-Inf,2,baseline C03,2026-10-23 2026-10-26,2,1,0.342380227506653,1,154.468743000004,97.5505230000094,211.386963,1.5,-23.0532704603983,14.2545297420478,NaN,"2 trials; check session and link power before pooling"
+noise_-12dBFS,-12,1,N01,2026-10-23,0,0,0,0.793450685622763,NaN,NaN,NaN,5,-18.4235238417543,0,9.59707607152534,"single trial: no variability estimate, no trend claim"
+noise_-16dBFS,-16,1,N02,2026-10-26,1,1,0.206549314377237,1,370.983994000003,370.983994000003,370.983994000003,7,-21.1739233667631,0,10.8466765465165,"single trial: no variability estimate, no trend claim"
+noise_-18dBFS,-18,1,N03,2026-10-26,0,0,0,0.793450685622763,NaN,NaN,NaN,5,NaN,NaN,NaN,"single trial: no variability estimate, no trend claim"

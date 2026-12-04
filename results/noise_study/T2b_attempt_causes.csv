@@ -1,0 +1,6 @@
+runId,condition,trialsInCondition,attemptsA,success,noise_checksum,sync_header,switching_fragment,no_reply_energy,AtoB_loss,ambiguous_energy,ambiguous_no_reference,legacy_success,legacy_noise_checksum,legacy_sync_header,legacy_switching_fragment,legacy_no_reply_energy,legacy_AtoB_loss,legacy_ambiguous_energy,legacy_ambiguous_no_reference,failedAttempts,legacyDiffers,retransmissionsA,timeoutsA,duplicateRepliesB,BpairingVerified
+baseline,clean,2,5,5,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,1
+N01,noise_-12dBFS,1,7,1,4,0,2,0,0,0,0,1,4,0,2,0,0,0,0,6,0,5,6,5,1
+N02,noise_-16dBFS,1,12,5,4,0,3,0,0,0,0,5,4,0,3,0,0,0,0,7,0,7,7,7,1
+C03,clean,2,8,5,0,0,2,1,0,0,0,5,0,0,3,0,0,0,0,3,1,3,3,3,1
+N03,noise_-18dBFS,1,6,0,0,0,0,6,0,0,0,0,0,0,0,6,0,0,0,6,0,5,6,5,1

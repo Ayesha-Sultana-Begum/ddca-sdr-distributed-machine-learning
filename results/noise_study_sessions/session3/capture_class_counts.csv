@@ -1,0 +1,15 @@
+runId,receiver,linkDirection,captures,accepted,stale_valid_packet,checksum_failure,sync_header_failure,truncated_fragment,energy_fragment_no_sync,empty_capture,other
+baseline,A,B->A,5,5,0,0,0,0,0,0,0
+baseline,B,A->B,84,6,0,0,0,3,2,73,0
+N01,A,B->A,133,1,0,5,0,0,3,124,0
+N01,B,A->B,411,7,0,0,0,3,2,399,0
+N02,A,B->A,168,5,0,9,0,0,5,149,0
+N02,B,A->B,206,13,0,0,0,4,7,182,0
+C03,A,B->A,74,5,0,0,0,0,2,67,0
+C03,B,A->B,206,9,0,0,0,1,5,191,0
+N03,A,B->A,138,0,0,0,0,0,0,138,0
+N03,B,A->B,388,6,0,0,0,2,4,376,0
+C04,A,B->A,51,5,0,0,0,0,2,44,0
+C04,B,A->B,97,8,0,0,0,1,1,87,0
+N04c,A,B->A,138,0,0,0,0,0,0,138,0
+N04c,B,A->B,381,6,0,0,0,4,0,371,0

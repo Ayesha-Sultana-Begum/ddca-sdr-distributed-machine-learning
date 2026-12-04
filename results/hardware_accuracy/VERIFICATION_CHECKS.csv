@@ -1,0 +1,22 @@
+check,result,detail
+Nov 16 corrections preserved,PASS,"N07 14.11 dB (corrected, not pipeline 21.19), N08 10.91 dB, N08d 19.40 dB"
+committed rounds = pipeline (baseline),PASS,5 vs 5
+committed rounds = pipeline (N01),PASS,1 vs 1
+committed rounds = pipeline (N02),PASS,5 vs 5
+committed rounds = pipeline (C03),PASS,5 vs 5
+committed rounds = pipeline (N03),PASS,0 vs 0
+committed rounds = pipeline (C04),PASS,5 vs 5
+committed rounds = pipeline (N04c),PASS,0 vs 0
+committed rounds = pipeline (C05),PASS,5 vs 5
+committed rounds = pipeline (N06),PASS,5 vs 5
+committed rounds = pipeline (N07),PASS,5 vs 5
+committed rounds = pipeline (N08),PASS,0 vs 0
+committed rounds = pipeline (N08d),PASS,5 vs 5
+elapsed time = pipeline elapsedA_s,PASS,max |diff| 0.00e+00 s
+reported gap = pipeline dualityGap,PASS,max |diff| 0.00e+00
+pipeline elapsed time vs wall-clock commit timestamps,PASS,max |diff| 0.140 s (inter-round bookkeeping)
+every committed model bit-identical to the 10-23 baseline at the same round,PASS,41 committed models
+node A and node B models give identical predictions,PASS,min agreement 1.000000
+all runs used the same training examples per round,PASS,alpha support identical to baseline
+accuracy curves of all completed runs coincide,PASS,"baseline, N02, C03, C04, C05, N06, N07, N08d"
+every plotted time/accuracy point has a CSV row,PASS,57 rows

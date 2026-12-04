@@ -1,0 +1,34 @@
+runId,condition,attempt,sentKind,sentRound,listenResult,captures,listenSeconds,bPairingVerified,bReceivedThisPacket,bReplyKind,bReplyCopies,cause,causeDescription,capturesWithReplyEnergy,completeCopiesHeard,checksumRejects,energyInCopies_est,causeLegacy,capturesWithReplyEnergyLegacy,completeCopiesHeardLegacy,energyInCopiesLegacy_est
+baseline,clean,1,update,1,received B(1),1,5.9151882,1,1,reply,5,success,"reply decoded",1,1,0,0.90,success,1,1,0.90
+baseline,clean,2,update,2,received B(2),1,4.9862266,1,1,reply,5,success,"reply decoded",1,1,0,1.00,success,1,1,1.00
+baseline,clean,3,update,3,received B(3),1,4.8958886,1,1,reply,5,success,"reply decoded",1,1,0,0.68,success,1,1,0.68
+baseline,clean,4,update,4,received B(4),1,4.9112727,1,1,reply,5,success,"reply decoded",1,1,0,1.04,success,1,1,1.04
+baseline,clean,5,update,5,received B(5),1,5.008857,1,1,reply,5,success,"reply decoded",1,1,0,1.03,success,1,1,1.03
+C05,clean,1,update,1,received B(1),1,5.3996935,1,1,reply,5,success,"reply decoded",1,1,0,1.00,success,1,1,1.00
+C05,clean,2,update,2,received B(2),1,4.6063452,1,1,reply,5,success,"reply decoded",1,1,0,0.99,success,1,1,0.99
+C05,clean,3,update,3,received B(3),1,4.5553524,1,1,reply,5,success,"reply decoded",1,1,0,1.08,success,1,1,1.08
+C05,clean,4,update,4,received B(4),1,4.3052043,1,1,reply,5,success,"reply decoded",1,1,0,1.06,success,1,1,1.06
+C05,clean,5,update,5,received B(5),1,4.4375747,1,1,reply,5,success,"reply decoded",1,1,0,0.85,success,1,1,0.85
+N06,noise_-18dBFS,1,update,1,received B(1),1,4.3814946,1,1,reply,5,success,"reply decoded",1,1,0,0.87,success,1,1,0.87
+N06,noise_-18dBFS,2,update,2,received B(2),1,4.4205707,1,1,reply,5,success,"reply decoded",1,1,0,1.01,success,1,1,1.01
+N06,noise_-18dBFS,3,update,3,received B(3),1,4.3536631,1,1,reply,5,success,"reply decoded",1,1,0,1.00,success,1,1,1.00
+N06,noise_-18dBFS,4,update,4,received B(4),1,4.1716284,1,1,reply,5,success,"reply decoded",1,1,0,0.82,success,1,1,0.82
+N06,noise_-18dBFS,5,update,5,timeout,23,26.3809458,1,1,reply,5,switching_fragment,"ESTIMATE: only fragment(s) of a reply copy (< 0.6 copy) reached A; consistent with TX-to-RX switch-over loss",1,0,0,0.29,switching_fragment,1,0,0.29
+N06,noise_-18dBFS,6,retransmit,5,received B(5),1,4.3285153,1,1,duplicate_reply,5,success,"reply decoded",1,1,0,1.01,success,1,1,1.01
+N07,noise_-16dBFS,1,update,1,received B(1),1,4.2238582,1,1,reply,5,success,"reply decoded",1,1,0,0.98,success,1,1,0.98
+N07,noise_-16dBFS,2,update,2,received B(2),1,4.1720204,1,1,reply,5,success,"reply decoded",1,1,0,1.01,success,1,1,1.01
+N07,noise_-16dBFS,3,update,3,received B(3),1,4.4706507,1,1,reply,5,success,"reply decoded",1,1,0,1.01,success,1,1,1.01
+N07,noise_-16dBFS,4,update,4,received B(4),1,4.3869121,1,1,reply,5,success,"reply decoded",1,1,0,1.00,success,1,1,1.00
+N07,noise_-16dBFS,5,update,5,received B(5),1,4.5580248,1,1,reply,5,success,"reply decoded",1,1,0,0.93,success,1,1,0.93
+N08,noise_-12dBFS,1,update,1,timeout,23,26.2866352,1,1,reply,5,noise_checksum,"complete reply copy(ies) heard, all failed the checksum",3,2,2,1.03 1.22 0.24,noise_checksum,3,2,1.03 1.22 0.24
+N08,noise_-12dBFS,2,retransmit,1,timeout,23,26.2307954,1,1,duplicate_reply,5,noise_checksum,"complete reply copy(ies) heard, all failed the checksum",2,2,2,1.05 1.04,noise_checksum,2,2,1.05 1.04
+N08,noise_-12dBFS,3,retransmit,1,timeout,23,26.3035272,1,1,duplicate_reply,5,noise_checksum,"complete reply copy(ies) heard, all failed the checksum",2,1,1,0.97 0.36,noise_checksum,2,1,0.97 0.36
+N08,noise_-12dBFS,4,retransmit,1,timeout,23,26.5362927,1,1,duplicate_reply,5,switching_fragment,"ESTIMATE: only fragment(s) of a reply copy (< 0.6 copy) reached A; consistent with TX-to-RX switch-over loss",1,0,0,0.26,switching_fragment,1,0,0.26
+N08,noise_-12dBFS,5,retransmit,1,timeout,23,26.4458073,1,1,duplicate_reply,5,noise_checksum,"complete reply copy(ies) heard, all failed the checksum",2,2,2,0.95 0.75,noise_checksum,2,2,0.95 0.75
+N08,noise_-12dBFS,6,retransmit,1,timeout,23,26.4730975,1,1,duplicate_reply,5,noise_checksum,"complete reply copy(ies) heard, all failed the checksum",1,1,1,0.55,noise_checksum,1,1,0.55
+N08d,noise_-12dBFS,1,update,1,received B(1),1,4.8294955,1,1,reply,5,success,"reply decoded",1,1,0,0.97,success,1,1,0.97
+N08d,noise_-12dBFS,2,update,2,timeout,23,26.3779175,1,1,reply,5,switching_fragment,"ESTIMATE: only fragment(s) of a reply copy (< 0.6 copy) reached A; consistent with TX-to-RX switch-over loss",1,0,0,0.33,switching_fragment,1,0,0.33
+N08d,noise_-12dBFS,3,retransmit,2,received B(2),1,4.1122055,1,1,duplicate_reply,5,success,"reply decoded",1,1,0,1.02,success,1,1,1.02
+N08d,noise_-12dBFS,4,update,3,received B(3),1,4.0117261,1,1,reply,5,success,"reply decoded",1,1,0,1.00,success,1,1,1.00
+N08d,noise_-12dBFS,5,update,4,received B(4),1,4.0220626,1,1,reply,5,success,"reply decoded",1,1,0,1.06,success,1,1,1.06
+N08d,noise_-12dBFS,6,update,5,received B(5),1,4.0834005,1,1,reply,5,success,"reply decoded",1,1,0,0.74,success,1,1,0.74

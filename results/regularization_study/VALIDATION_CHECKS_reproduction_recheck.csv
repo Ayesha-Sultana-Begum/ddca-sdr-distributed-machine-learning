@@ -1,0 +1,3 @@
+check,result,detail
+U lambda=1 reproduces the 11-25 baseline: identical correct-example counts in all 100 rounds,PASS,rounds compared 100; first/last counts 338693/365351
+U lambda=0.1 reproduces the 11-25 baseline: identical correct-example counts in all 100 rounds,PASS,rounds compared 100; first/last counts 338693/365351

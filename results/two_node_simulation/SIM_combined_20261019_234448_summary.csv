@@ -1,0 +1,2 @@
+dataSource,roundsCompared,committedA,committedB,tentativeB,updateTransmissionsA,retransmissionsA,duplicateRepliesB,totalCommTimeA_s,totalComputeTimeA_s,meanCommTimePerRoundA_s,maxModelDifferenceAB,finalDualityGap,statusA,statusB
+SIMULATION,5,5,5,0,9,4,2,2.52307699999213,0.077817,0.504615399998426,3.81689999105978e-08,0.841838666089967,done,done

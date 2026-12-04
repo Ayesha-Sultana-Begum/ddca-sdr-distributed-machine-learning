@@ -1,0 +1,10 @@
+check,result,detail
+"corrected local step equals local_SVM.m at lambda=1 (bit for bit)",PASS,""
+"C lambda=1: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.815e-01, max v rel err 4.62e-14, min prediction agreement 1.000000"
+"U lambda=1 reproduces the 11-25 baseline accuracy in all 100 rounds",FAIL,""
+"C lambda=0.1: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.815e-01, max v rel err 6.01e-14, min prediction agreement 1.000000"
+"U lambda=0.1 reproduces the 11-25 baseline accuracy in all 100 rounds",FAIL,""
+"C lambda=0.01: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.815e-01, max v rel err 4.87e-14, min prediction agreement 1.000000"
+"C lambda=0.001: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.815e-01, max v rel err 5.56e-14, min prediction agreement 1.000000"
+"C lambda=0.0001: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.799e-01, max v rel err 4.51e-14, min prediction agreement 1.000000"
+"C lambda=1e-05: alpha feasible, gap >= 0, D non-decreasing, v = A*alpha",PASS,"min gap 1.231e-01, max v rel err 9.11e-14, min prediction agreement 1.000000"

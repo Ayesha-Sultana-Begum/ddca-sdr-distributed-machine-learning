@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis and the reference DDCA work it builds on."
+title: "ddca-sdr-distributed-machine-learning: Two-node DDCA over USRP N210 software-defined radios"
+type: software
+license: MIT
+authors:
+  - family-names: Begum
+    given-names: Ayesha Sultana
+    affiliation: "California State University, Northridge"
+repository-code: "https://github.com/Ayesha-Sultana-Begum/ddca-sdr-distributed-machine-learning"
+date-released: 2026-12-04
+references:
+  - type: thesis
+    title: "Distributed ML Process Hardware Implementation with SDR's"
+    authors:
+      - family-names: Begum
+        given-names: Ayesha Sultana
+    institution:
+      name: "California State University, Northridge"
+    thesis-type: "Master's thesis"
+    year: 2026
+  - type: article
+    title: "Distributed dual coordinate ascent in general tree networks and communication network effect on synchronous machine learning"
+    authors:
+      - family-names: Cho
+        given-names: Myung
+      - family-names: Lai
+        given-names: Lifeng
+      - family-names: Xu
+        given-names: Weiyu
+    journal: "IEEE Journal on Selected Areas in Communications"
+    volume: 39
+    issue: 7
+    start: 2105
+    end: 2119
+    year: 2021
+    doi: "10.1109/JSAC.2021.3078495"

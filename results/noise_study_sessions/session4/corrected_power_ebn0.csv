@@ -1,0 +1,7 @@
+runId,addedNoiseA_dBFS,committedRounds,retransmissionsA,checksumFailuresA,BtoA_packets_n,BtoA_packetPower_median_dBFS_est,BtoA_min,BtoA_max,AtoB_packetPower_median_dBFS_est,AtoB_min,AtoB_max,EbN0A_median_dB_est,EbN0A_min,EbN0A_max,BtoA_source
+baseline,clean,5,0,0,5,-15.93,-17.63,-15.76,-18.3,-21.05,-17.33,n/a (clean),,,pipeline value (unchanged)
+C05,clean,5,0,0,5,-18.18,-18.88,-17.83,-24.37,-26.94,-22.69,n/a (clean),,,pipeline value (unchanged)
+N06,-18.0,5,1,0,5,-18.8,-19.65,-18.75,-23.48,-26.45,-22.36,15.22,14.37,15.27,pipeline value (unchanged)
+N07,-16.0,5,0,0,5,-17.91,-19.99,-17.74,-21.8,-23.57,-20.06,14.11,12.03,14.28,recomputed: floor = configured -16 dBFS (pipeline used assumed -83)
+N08,-12.0,0,5,8,8,-17.11,-19.72,-16.25,-21.75,-24.15,-20.46,10.91,8.3,11.77,pipeline value (unchanged)
+N08d,-12.0,5,1,0,5,-8.62,-9.92,-8.35,-9.26,-13.25,-8.23,19.4,18.1,19.67,pipeline value (unchanged)

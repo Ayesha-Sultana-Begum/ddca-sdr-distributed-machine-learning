@@ -1,0 +1,11 @@
+runId,receiver,linkDirection,captures,accepted,stale_valid_packet,checksum_failure,sync_header_failure,truncated_fragment,energy_fragment_no_sync,empty_capture,other,trialsInCondition,addedNoiseAtReceiver_dBFS,failuresOnly,note
+baseline,A,B->A,5,5,0,0,0,0,0,0,0,2,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+baseline,B,A->B,84,6,0,0,0,3,2,73,0,2,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N01,A,B->A,133,1,0,5,0,0,3,124,0,1,-12,5,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N01,B,A->B,411,7,0,0,0,3,2,399,0,1,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N02,A,B->A,168,5,0,9,0,0,5,149,0,1,-16,9,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N02,B,A->B,206,13,0,0,0,4,7,182,0,1,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+C03,A,B->A,74,5,0,0,0,0,2,67,0,2,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+C03,B,A->B,206,9,0,0,0,1,5,191,0,2,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N03,A,B->A,138,0,0,0,0,0,0,138,0,1,-18,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
+N03,B,A->B,388,6,0,0,0,2,4,376,0,1,-Inf,0,"empty_capture = no peer energy (not a failure); captures overlap by 0.4 s, so one packet copy can appear in two captures"
