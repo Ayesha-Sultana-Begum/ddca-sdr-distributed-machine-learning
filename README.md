@@ -35,9 +35,10 @@ reference DDCA implementation of Cho, Lai and Xu.
 9. [Running the two-node experiments](#9-running-the-two-node-experiments)
 10. [Running the software validation](#10-running-the-software-validation)
 11. [Understanding the outputs](#11-understanding-the-outputs)
-12. [Verified results](#12-verified-results)
-13. [Limitations](#13-limitations)
-14. [References and acknowledgements](#14-references-and-acknowledgements)
+12. [Results and figures](#12-results-and-figures)
+13. [Verified results](#13-verified-results)
+14. [Limitations](#14-limitations)
+15. [References and acknowledgements](#15-references-and-acknowledgements)
 
 Repository layout:
 
@@ -50,7 +51,7 @@ analysis/               Software-only analyses used in the thesis
   hardware_accuracy/      accuracy of every committed hardware model (needs non-public raw logs)
   regularization_study/   numerical study of the regularization parameter (corrected DDCA)
 results/                Summary tables and figures behind the thesis numbers (CSV, PNG)
-figures/                Architecture, packet and protocol diagrams; two thesis result figures
+figures/                Architecture, packet and protocol diagrams; thesis and defense result figures
 docs/                   Hardware set-up, software set-up, experiments, reproducibility, math notes
 examples/               Command sequences for typical sessions
 external/               Place for the upstream repository and non-public dependencies (git-ignored)
@@ -253,7 +254,83 @@ A run is complete when both nodes print status `done` and `Committed rounds: 5 o
 files have five rows, and the combined results show the same model on both nodes (up to the float32
 rounding of the peer update).
 
-## 12. Verified results
+## 12. Results and figures
+
+All figures are unedited copies of the thesis and defense figures (sources and checksums:
+[figures/FIGURE_SOURCES.md](figures/FIGURE_SOURCES.md)). Each hardware point is **one run**; there was
+one trial per condition, so no averages or statistical comparisons are drawn. Noise levels are
+**software-added noise settings in dBFS** at node A's receiver; Eb/N0 values are **estimates**, not
+dBFS settings.
+
+### 12.1 Physical SDR experiments (two USRP N210 radios)
+
+**Hardware run completion, grouped by noise condition** (defense slide 15): committed learning rounds
+of all 12 valid hardware runs; 8 completed all five rounds, 4 stopped safely, 41 rounds committed.
+
+![Committed learning rounds per valid hardware run](figures/defense_slide15_committed_rounds_per_run.png)
+
+**Noise-condition comparisons**
+
+| Figure | What it shows |
+|---|---|
+| [Thesis Figure 5.4](figures/thesis_fig5_4_listen_attempts_by_cause.png) | Node A listen attempts by cause in the noise-condition sessions |
+| [Committed rounds vs. estimated Eb/N0](results/noise_study/figures/fig3_committed_rounds_vs_estimated_ebn0.png) | First five runs only; Eb/N0 estimated from packet power and the dBFS setting |
+| [Added noise vs. packet power](results/noise_study/figures/fig4_added_noise_vs_packet_power.png) | First five runs; estimated packet power per run |
+| [Packet power timeline](results/noise_study/figures/fig6_packet_power_timeline.png) | First five runs; shows the link power drift between sessions |
+| [Capture classes](results/noise_study/figures/fig8_capture_classes.png) | First five runs; decoder outcome of every capture with peer energy |
+| [Attempts by cause](results/noise_study/figures/fig5_attempts_by_cause.png) | First five runs; node A attempts by cause |
+
+**Retransmission overhead** (defense slide 16; thesis Table 5.3): a round that succeeds on the first
+attempt takes about 19 s; each failed exchange adds about 39 s.
+
+![Median communication time per committed round](figures/defense_slide16_retransmission_overhead.png)
+
+Also: [thesis Figure 5.3](figures/thesis_fig5_3_retransmissions_and_checksum_failures.png)
+(retransmissions and checksum failures per run, initial sessions) and
+[communication time per round](results/noise_study/figures/fig7_commtime_per_round.png) (first five runs).
+
+**Duality gap versus communication rounds** (first five runs): the same gap is reached at every
+committed round in all runs; noise changes only when it is reached.
+
+![Duality gap vs round](results/noise_study/figures/fig1_gap_vs_round.png)
+
+**Duality gap versus elapsed time** (first five runs):
+
+![Duality gap vs elapsed time](results/noise_study/figures/fig2_gap_vs_elapsed_time.png)
+
+**Hardware model accuracy versus elapsed time** (thesis Figure 5.6): accuracy of every committed
+hardware model, in three panels (no added noise, −16 dBFS, −12 dBFS). Communication failures delay or
+stop learning, but every committed model is identical to the clean-baseline model of the same round.
+Open circles mark rounds that needed a retransmission; crosses mark safe stops. Eb/N0 values are
+estimates.
+
+> **Accuracy here is measured on a training subset of n = 97,870 samples** (training samples whose dual
+> coefficients stayed zero), **not on an independent held-out test set.** The models come from the
+> hardware runs; the accuracy was computed offline in MATLAB.
+
+![Hardware model accuracy vs elapsed time](figures/thesis_fig5_6_hardware_accuracy_vs_elapsed_time.png)
+
+**Hardware model accuracy versus communication rounds** (thesis Figure 5.5): solid line = node A's
+committed hardware models (training subset, n = 97,870; not a held-out test); dashed line = software
+test accuracy (held-out, n = 116,201) of the separate software-only evaluation.
+
+![Accuracy vs round](figures/accuracy_vs_round_hardware_and_heldout.png)
+
+### 12.2 Software-only evaluations (MATLAB, no radios)
+
+**Held-out accuracy of the unchanged two-node DDCA** (thesis Figure 5.7; held-out test set,
+n = 116,201): 62.88 % test accuracy after 300 rounds.
+
+![Held-out software accuracy](figures/thesis_fig5_7_heldout_software_accuracy.png)
+
+**Corrected-DDCA regularization study** (thesis Figure 5.8; training accuracy, software only):
+λ = 1 … 10⁻⁴ give 62.89 %; λ = 10⁻⁵ gives 68.79 % at round 100.
+
+![Regularization study](figures/regularization_study_training_accuracy.png)
+
+**Three-node DDCA** (software only; never run on radios): [duality gap per round](results/three_node_software/convergence.png).
+
+## 13. Verified results
 
 From the thesis; the supporting tables are in [`results/`](results/README.md).
 
@@ -277,7 +354,7 @@ From the thesis; the supporting tables are in [`results/`](results/README.md).
 - Corrected-DDCA regularization study (training accuracy, software only): λ = 1 … 10⁻⁴ give
   62.89 %; λ = 10⁻⁵ gives 68.79 % at round 100.
 
-## 13. Limitations
+## 14. Limitations
 
 - One trial per condition; no variability estimate.
 - Noise was added in software at one receiver only; no RF noise source was used.
@@ -290,7 +367,7 @@ From the thesis; the supporting tables are in [`results/`](results/README.md).
   problem; see [docs/math_notes.md](docs/math_notes.md).
 - The three-node system was never run on radios.
 
-## 14. References and acknowledgements
+## 15. References and acknowledgements
 
 The DDCA algorithm and the reference implementation are the work of **Prof. Myung (Michael) Cho**
 and co-authors; the reference code is used unchanged and is **not** redistributed here:
